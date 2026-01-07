@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+body{
+    background:#0B1120;
+    color:#fff;
+}
+
+/* NAVBAR */
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(11,17,32,0.7);
+    backdrop-filter:blur(12px);
+    z-index:100;
+}
+.logo{
+    font-size:22px;
+    font-weight:700;
+}
+.logo span{color:#38BDF8;}
+nav a{
+    color:#fff;
+    margin:0 10px;
+    text-decoration:none;
+    font-size:14px;
+}
+.btn-nav{
+    background:#3B82F6;
+    padding:8px 16px;
+    border-radius:8px;
+    text-decoration:none;
+    color:#fff;
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    padding:120px 8% 60px;
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    align-items:center;
+    background:linear-gradient(135deg,#0B1120,#1E293B);
+}
+.hero h1{
+    font-size:48px;
+}
+.hero h1 span{
+    color:#38BDF8;
+    text-shadow:0 0 15px rgba(56,189,248,.7);
+}
+.hero p{
+    margin:20px 0;
+    max-width:500px;
+}
+.hero-img img{
+    width:100%;
+    filter:drop-shadow(0 20px 40px rgba(0,0,0,.6));
+}
+
+/* BUTTON */
+.btn{
+    padding:12px 26px;
+    border-radius:8px;
+    text-decoration:none;
+    display:inline-block;
+}
+.primary{
+    background:#3B82F6;
+    color:#fff;
+}
+.secondary{
+    border:1px solid #3B82F6;
+    color:#3B82F6;
+}
+
+/* STATS */
+.stats{
+    display:flex;
+    gap:30px;
+    margin-top:30px;
+}
+.stats h3{
+    font-size:28px;
+    color:#38BDF8;
+}
+
+/* SERVICES */
+.services{
+    padding:80px 8%;
+}
+.services h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+.glass-card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:16px;
+    transition:.3s;
+}
+.glass-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(59,130,246,.25);
+}
+
+/* ADVANTAGES */
+.advantages{
+    padding:80px 8%;
+    background:#020617;
+}
+.advantages ul li{
+    margin:12px 0;
+}
+
+/* CTA */
+.cta{
+    padding:80px 8%;
+    text-align:center;
+    background:linear-gradient(135deg,#2563EB,#7C3AED);
+}
+
+/* WA FLOAT */
+.wa-float{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    background:#25D366;
+    color:#fff;
+    font-size:26px;
+    padding:15px;
+    border-radius:50%;
+    text-decoration:none;
+}
